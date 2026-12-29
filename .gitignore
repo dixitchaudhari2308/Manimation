@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+media/
+data/
+node_modules/
+dist/
+.DS_Store
+
+# Paper drafts and submission packages (kept local, not published)
+/docs/paper/
+/MANImation final draft/
+/MANImation MTAP/
+/*.zip
